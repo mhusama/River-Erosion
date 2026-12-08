@@ -1,0 +1,38 @@
+{
+  "feature_cols": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "NDWI",
+    "MNDWI",
+    "NDVI",
+    "dist_to_water_m",
+    "bank_curvature_proxy",
+    "channel_width_proxy",
+    "hist_water_freq",
+    "prev_step_eroded",
+    "district_id",
+    "total_rain_mm",
+    "max_weekly_7day_mm",
+    "max_daily_1day_mm",
+    "heavy_rain_days_gt20mm"
+  ],
+  "no_rain_feature_cols": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "NDWI",
+    "MNDWI",
+    "NDVI",
+    "dist_to_water_m",
+    "bank_curvature_proxy",
+    "channel_width_proxy",
+    "hist_water_freq",
+    "prev_step_eroded",
+    "district_id"
+  ]
+}

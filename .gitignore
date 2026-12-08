@@ -1,0 +1,24 @@
+# Large raw Sentinel-2 GeoTIFF composites (~6.1 GB total; host externally e.g. Zenodo/GEE)
+Annual Dataset/
+Semi Annual Dataset/
+
+# Large derived raster outputs & model binaries (host on Zenodo / GitHub Releases)
+outputs/water_masks/
+outputs/change_maps/
+outputs/risk_maps/
+outputs/models/*.joblib
+
+# Keep compact Parquet datasets (~4.4 MB) in Git; ignore duplicate CSVs (~25.4 MB)
+outputs/datasets/*.csv
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

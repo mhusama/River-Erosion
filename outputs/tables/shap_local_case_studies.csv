@@ -1,0 +1,5 @@
+district_id,district_name,transition,utm_x,utm_y,target_erosion,predicted_prob,base_value_log_odds,shap_sum_log_odds,top_3_contributors
+1,Kurigram,2024->2025,771085.0,2828675.0,1,0.908502,-0.118567,2.414044,bank_curvature_proxy=0.459 (SHAP=+0.873); channel_width_proxy=0.620 (SHAP=+0.695); hist_water_freq=0.875 (SHAP=+0.391)
+2,Gaibandha,2024->2025,770075.0,2789685.0,1,0.909791,-0.118567,2.429648,bank_curvature_proxy=0.649 (SHAP=+0.831); channel_width_proxy=0.659 (SHAP=+0.687); district_id=2.000 (SHAP=-0.210)
+3,Jamalpur,2024->2025,770985.0,2781655.0,1,0.941485,-0.118567,2.896745,channel_width_proxy=0.797 (SHAP=+0.820); bank_curvature_proxy=0.639 (SHAP=+0.715); district_id=3.000 (SHAP=+0.268)
+4,Sirajganj,2024->2025,778485.0,2703905.0,1,0.940973,-0.118567,2.887495,bank_curvature_proxy=0.773 (SHAP=+0.735); channel_width_proxy=0.822 (SHAP=+0.730); hist_water_freq=0.875 (SHAP=+0.310)

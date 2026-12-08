@@ -1,0 +1,142 @@
+{
+  "best_annual_model": "LightGBM",
+  "selection_criterion": "holdout_roc_auc",
+  "best_annual_metrics": {
+    "experiment": "Exp1_Annual_Full",
+    "model": "LightGBM",
+    "n_features": 18.0,
+    "n_dev": 24000.0,
+    "n_holdout": 8000.0,
+    "loyo_mean_roc_auc": 0.840846,
+    "loyo_std_roc_auc": 0.034639,
+    "holdout_roc_auc": 0.853235,
+    "loyo_mean_pr_auc": 0.815394,
+    "loyo_std_pr_auc": 0.037084,
+    "holdout_pr_auc": 0.826647,
+    "loyo_mean_f1": 0.745782,
+    "loyo_std_f1": 0.066353,
+    "holdout_f1": 0.790138,
+    "loyo_mean_precision": 0.758082,
+    "loyo_std_precision": 0.028768,
+    "holdout_precision": 0.768304,
+    "loyo_mean_recall": 0.74725,
+    "loyo_std_recall": 0.135177,
+    "holdout_recall": 0.81325,
+    "loyo_mean_balanced_accuracy": 0.752208,
+    "loyo_std_balanced_accuracy": 0.039832,
+    "holdout_balanced_accuracy": 0.784,
+    "loyo_mean_brier_score": 0.170111,
+    "loyo_std_brier_score": 0.027461,
+    "holdout_brier_score": 0.154095
+  },
+  "feature_cols": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "NDWI",
+    "MNDWI",
+    "NDVI",
+    "dist_to_water_m",
+    "bank_curvature_proxy",
+    "channel_width_proxy",
+    "hist_water_freq",
+    "prev_step_eroded",
+    "district_id",
+    "total_rain_mm",
+    "max_weekly_7day_mm",
+    "max_daily_1day_mm",
+    "heavy_rain_days_gt20mm"
+  ],
+  "no_rain_feature_cols": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "NDWI",
+    "MNDWI",
+    "NDVI",
+    "dist_to_water_m",
+    "bank_curvature_proxy",
+    "channel_width_proxy",
+    "hist_water_freq",
+    "prev_step_eroded",
+    "district_id"
+  ],
+  "annual_best_params": {
+    "RandomForest": {
+      "n_estimators": 200,
+      "min_samples_split": 20,
+      "min_samples_leaf": 10,
+      "max_features": "sqrt",
+      "max_depth": 16
+    },
+    "XGBoost": {
+      "subsample": 0.7,
+      "reg_lambda": 5.0,
+      "n_estimators": 300,
+      "min_child_weight": 3,
+      "max_depth": 6,
+      "learning_rate": 0.02,
+      "colsample_bytree": 0.6
+    },
+    "LightGBM": {
+      "subsample_freq": 1,
+      "subsample": 0.7,
+      "reg_lambda": 5.0,
+      "num_leaves": 31,
+      "n_estimators": 300,
+      "min_child_samples": 80,
+      "max_depth": -1,
+      "learning_rate": 0.02,
+      "colsample_bytree": 0.6
+    },
+    "CatBoost": {
+      "subsample": 0.7,
+      "random_strength": 2.0,
+      "learning_rate": 0.04,
+      "l2_leaf_reg": 1.0,
+      "iterations": 250,
+      "depth": 6
+    }
+  },
+  "semiannual_best_params": {
+    "RandomForest": {
+      "n_estimators": 300,
+      "min_samples_split": 5,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "max_depth": 12
+    },
+    "XGBoost": {
+      "subsample": 0.7,
+      "reg_lambda": 5.0,
+      "n_estimators": 300,
+      "min_child_weight": 3,
+      "max_depth": 6,
+      "learning_rate": 0.02,
+      "colsample_bytree": 0.6
+    },
+    "LightGBM": {
+      "subsample_freq": 1,
+      "subsample": 0.8,
+      "reg_lambda": 1.0,
+      "num_leaves": 127,
+      "n_estimators": 300,
+      "min_child_samples": 10,
+      "max_depth": 5,
+      "learning_rate": 0.04,
+      "colsample_bytree": 0.6
+    },
+    "CatBoost": {
+      "subsample": 1.0,
+      "random_strength": 1.0,
+      "learning_rate": 0.06,
+      "l2_leaf_reg": 10.0,
+      "iterations": 250,
+      "depth": 6
+    }
+  }
+}

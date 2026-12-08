@@ -1,0 +1,11 @@
+map_label,risk_map_file,baseline_year,district_id,district_name,active_corridor_land_km2,high_risk_km2_ge_070,moderate_risk_km2_040_070,low_risk_km2_lt_040,high_risk_pct,mean_predicted_prob
+Retrospective_2024_to_2025,jamuna_erosion_prob_2024_to_2025.tif,2024,1,Kurigram,478.1295,86.9853,103.3598,287.7844,18.19,0.3641
+Retrospective_2024_to_2025,jamuna_erosion_prob_2024_to_2025.tif,2024,2,Gaibandha,210.5454,40.9683,51.0382,118.5389,19.46,0.3731
+Retrospective_2024_to_2025,jamuna_erosion_prob_2024_to_2025.tif,2024,3,Jamalpur,567.8061,44.732,146.1346,376.9395,7.88,0.3303
+Retrospective_2024_to_2025,jamuna_erosion_prob_2024_to_2025.tif,2024,4,Sirajganj,762.8875,125.0849,126.9856,510.817,16.4,0.3436
+Retrospective_2024_to_2025,jamuna_erosion_prob_2024_to_2025.tif,2024,0,Corridor_Total,2019.3685,297.7705,427.5182,1294.0798,14.75,0.3478
+Forward_Baseline_2025,jamuna_erosion_risk_2025_baseline.tif,2025,1,Kurigram,471.518,92.6797,127.2505,251.5878,19.66,0.3999
+Forward_Baseline_2025,jamuna_erosion_risk_2025_baseline.tif,2025,2,Gaibandha,208.2536,44.2876,60.5939,103.3721,21.27,0.414
+Forward_Baseline_2025,jamuna_erosion_risk_2025_baseline.tif,2025,3,Jamalpur,530.5198,54.7043,99.1372,376.6783,10.31,0.2747
+Forward_Baseline_2025,jamuna_erosion_risk_2025_baseline.tif,2025,4,Sirajganj,758.6994,107.0993,103.7695,547.8306,14.12,0.2685
+Forward_Baseline_2025,jamuna_erosion_risk_2025_baseline.tif,2025,0,Corridor_Total,1968.9908,298.7709,390.7511,1279.4688,15.17,0.317
